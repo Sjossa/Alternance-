@@ -6,8 +6,8 @@ main {
   background-size: cover;
 }
 
-/* body { font-family: 'Garamond', serif; } */
-h1, h2, button,li {  font-family: 'Tinos', serif;
+
+h1, h2, h3,button,li {  font-family: 'Tinos', serif;
   font-weight: 700;}
 
 /* dans ton index.css */
@@ -27,6 +27,12 @@ h1, h2, button,li {  font-family: 'Tinos', serif;
 
 .tinos-bold-italic {
   font-family: 'Tinos', serif;
+  font-weight: 700;
+  font-style: italic;
+}
+
+.tinos-bold-italic {
+  font-family: "Tinos", serif;
   font-weight: 700;
   font-style: italic;
 }
