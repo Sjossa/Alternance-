@@ -1,0 +1,32 @@
+
+
+main {
+  /* background-image: url('../asset/image/travail.jpg'); */
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+/* body { font-family: 'Garamond', serif; } */
+h1, h2, button,li {  font-family: 'Tinos', serif;
+  font-weight: 700;}
+
+/* dans ton index.css */
+.tinos {
+  font-family: 'Tinos', serif;
+}
+
+.tinos-bold {
+  font-family: 'Tinos', serif;
+  font-weight: 700;
+}
+
+.tinos-italic {
+  font-family: 'Tinos', serif;
+  font-style: italic;
+}
+
+.tinos-bold-italic {
+  font-family: 'Tinos', serif;
+  font-weight: 700;
+  font-style: italic;
+}
